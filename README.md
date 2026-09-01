@@ -13,7 +13,7 @@ Currently crafting custom web applications and designing end-to-end automated wo
 
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
-| **AI Automation Platform** | Automated workflows, conversational AI assistants, and LLM orchestration for business process optimization. | `Python` `FastAPI` `LiteLLM` `CrewAI` | [Live Demo 🔗](https://ai-alexis-frontend.onrender.com/) |
+| **AI Automation Platform** | Automated workflows, conversational AI assistants, and LLM orchestration for business process optimization. | `Python` `FastAPI` `LiteLLM` `CrewAI` | [Live Demo 🔗](https://ai-alexis-frontend.vercel.app//) |
 | **Silvia Galván Handmade** | Custom responsive web design, performance tuning, technical SEO, and continuous infrastructure maintenance. | `Full Stack Web` `Responsive` `SEO` | [Visit Web 🔗](https://silviagalvanhandmade.com/) |
 
 ---
